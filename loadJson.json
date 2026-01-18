@@ -1,0 +1,110 @@
+{
+  "SettingModel": {
+    "version": 5,
+    "skel": "CH0297_home.skel",
+    "atlas": "CH0297_home.atlas",
+    "eyeTouch": "Touch_Me",
+    "idol": "Idle_01",
+    "x": 755,
+    "y": 800,
+    "scale": 0.45,
+    "angle": 0,
+    "bgmVolume": 0.1,
+    "talkVolume": 0.5,
+    "showTouch": false,
+    "panelDisplay": false,
+    "showTalkDialog": true,
+    "textX": 595,
+    "textY": 430,
+    "textSize": 16,
+    "autoTalk": 0,
+    "resolution": "2k",
+    "startAnimation": "Start_Idle_01",
+    "startScene": true,
+    "language": "Bahasa Indonesia"
+  },
+  "EventInfos" : [
+    {"BoneName": "Chest2_rot", "Width": 1500, "Height": 800, "Animations":
+    ["Talk_01_M","Talk_02_M","Talk_03_M","Talk_04_M","Talk_05_M"],
+  "AnimationIndex": 10, "TextIndex":  0, "ClickType" : "pointerdown", "EmptyAnimation": true},
+
+    {"BoneName": "R_arm_03_rot", "Width": 800, "Height": 500, "Animations":
+  ["Pat_01_M"], 
+  "AnimationIndex": 20, "TextIndex":  0, "ClickType" :  "pointerdown", "EmptyAnimation": false}
+  
+  ],
+  "AnimationsTexts" : {
+    "Bahasa Indonesia": {
+      "Audio/CH0297_MemorialLobby_1_1": "Ugh...",
+      "Audio/CH0297_MemorialLobby_1_2": "Aku berhasil manjat pager sih, tapi...",
+      "Audio/CH0297_MemorialLobby_2_1": "Bajuku malah nyangkut...",
+      "Audio/CH0297_MemorialLobby_2_2": "Gabisa gerak sama sekali...",
+      "Audio/CH0297_MemorialLobby_3_1": "Ugh... maaf banget...",
+      "Audio/CH0297_MemorialLobby_3_2": "Gara-gara aku maksa ambil jalan pintas...",
+      "Audio/CH0297_MemorialLobby_4_1": "...Eh? Sensei kok bisa nyampe seberang?",
+      "Audio/CH0297_MemorialLobby_4_2": "Hah? Di sebelah pager ternyata ada pintu kecil...?!",
+      "Audio/CH0297_MemorialLobby_5_1": "Yah... aku gak tau, jadi aku...",
+      "Audio/CH0297_MemorialLobby_5_2": "...Sensei... bisa tolong tarikin bajuku bentar gak?"
+    },
+    "中文": {
+      "Audio/CH0297_MemorialLobby_1_1": "呜呜……",
+      "Audio/CH0297_MemorialLobby_1_2": "总算翻过了栅栏，可是……",
+      "Audio/CH0297_MemorialLobby_2_1": "衣服被勾住了……",
+      "Audio/CH0297_MemorialLobby_2_2": "动不了……",
+      "Audio/CH0297_MemorialLobby_3_1": "呜……对不起……",
+      "Audio/CH0297_MemorialLobby_3_2": "都怪我想抄近路……",
+      "Audio/CH0297_MemorialLobby_4_1": "……咦？老师是怎么到对面去的……？",
+      "Audio/CH0297_MemorialLobby_4_2": "诶？栅栏旁边有扇小门……！？",
+      "Audio/CH0297_MemorialLobby_5_1": "呜呜呜……原来如此，我却……",
+      "Audio/CH0297_MemorialLobby_5_2": "……老师……可以帮我拉一下衣服吗？"
+    },
+    "日本語": {
+      "Audio/CH0297_MemorialLobby_1_1": "うぅっ……。",
+      "Audio/CH0297_MemorialLobby_1_2": "なんとか、フェンスは越えられました、けど……。",
+      "Audio/CH0297_MemorialLobby_2_1": "服が引っかかって……。",
+      "Audio/CH0297_MemorialLobby_2_2": "動けない、です……。",
+      "Audio/CH0297_MemorialLobby_3_1": "うぅ……ごめんなさい……。",
+      "Audio/CH0297_MemorialLobby_3_2": "私が、近道をしようとしたから……。",
+      "Audio/CH0297_MemorialLobby_4_1": "……あれ？先生は、どうやって向こう側に……？",
+      "Audio/CH0297_MemorialLobby_4_2": "えっ？フェンスの横に、くぐり戸……！？",
+      "Audio/CH0297_MemorialLobby_5_1": "ううぅ……そうとも知らず、私は……。",
+      "Audio/CH0297_MemorialLobby_5_2": "……先生……私の服、少し引っ張っていただいても、良いでしょうか？"
+    },
+    "English": {
+      "Audio/CH0297_MemorialLobby_1_1": "Ugh...",
+      "Audio/CH0297_MemorialLobby_1_2": "I made it over the fence, but...",
+      "Audio/CH0297_MemorialLobby_2_1": "My clothes got caught...",
+      "Audio/CH0297_MemorialLobby_2_2": "I can't move...",
+      "Audio/CH0297_MemorialLobby_3_1": "Sorry...",
+      "Audio/CH0297_MemorialLobby_3_2": "I tried to take a shortcut...",
+      "Audio/CH0297_MemorialLobby_4_1": "Huh? How did you get over there, Sensei?",
+      "Audio/CH0297_MemorialLobby_4_2": "There's a side gate?!",
+      "Audio/CH0297_MemorialLobby_5_1": "Uuu... I didn't know...",
+      "Audio/CH0297_MemorialLobby_5_2": "Sensei, can you help pull my clothes free?"
+    },
+    "Tiếng Việt": {
+      "Audio/CH0297_MemorialLobby_1_1": "Hự...",
+      "Audio/CH0297_MemorialLobby_1_2": "Đã trèo được qua hàng rào, nhưng...",
+      "Audio/CH0297_MemorialLobby_2_1": "Vướng áo rồi...",
+      "Audio/CH0297_MemorialLobby_2_2": "Không nhúc nhích được...",
+      "Audio/CH0297_MemorialLobby_3_1": "Xin lỗi...",
+      "Audio/CH0297_MemorialLobby_3_2": "Tại em muốn đi tắt...",
+      "Audio/CH0297_MemorialLobby_4_1": "Hể? Thầy sang đó bằng cách nào...?",
+      "Audio/CH0297_MemorialLobby_4_2": "Có cửa nhỏ bên cạnh à?!",
+      "Audio/CH0297_MemorialLobby_5_1": "Uuu... Em không biết...",
+      "Audio/CH0297_MemorialLobby_5_2": "Thầy... giúp em kéo áo được không?"
+    },
+    "Русский": {
+      "Audio/CH0297_MemorialLobby_1_1": "У-у...",
+      "Audio/CH0297_MemorialLobby_1_2": "Перелезла через забор, но...",
+      "Audio/CH0297_MemorialLobby_2_1": "Одежда зацепилась...",
+      "Audio/CH0297_MemorialLobby_2_2": "Не могу пошевелиться...",
+      "Audio/CH0297_MemorialLobby_3_1": "Простите...",
+      "Audio/CH0297_MemorialLobby_3_2": "Я хотела срезать путь...",
+      "Audio/CH0297_MemorialLobby_4_1": "А? Сэнсэй, как вы туда попали?",
+      "Audio/CH0297_MemorialLobby_4_2": "Там есть боковая калитка?!",
+      "Audio/CH0297_MemorialLobby_5_1": "У-у-у... Я и не знала...",
+      "Audio/CH0297_MemorialLobby_5_2": "Сэнсэй... помогите освободить одежду?"
+    }
+  }
+}
